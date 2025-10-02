@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Faysal Ahmed Emon - Portfolio</title>
+  <meta name="description" content="Content Creator, Professional Photographer, Facebook Page Monetization Expert. Portfolio, services, blog, and contact information.">
+  <!-- Google AdSense: Paste your code below after approval -->
+  <!-- <script data-ad-client="ca-pub-xxxxxxxxxxxxxxxx" async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script> -->
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%);
+      color: #222;
+      min-height: 100vh;
+    }
+    header {
+      background: #222;
+      color: #fff;
+      padding: 0 0 0 0;
+      box-shadow: 0 4px 12px 0 rgba(0,0,0,0.05);
+    }
+    .nav-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 1100px;
+      margin: auto;
+      padding: 0 30px;
+      height: 70px;
+    }
+    header h1 {
+      font-size: 1.4rem;
+      font-weight: 600;
+      margin: 0;
+      letter-spacing: 1px;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: 500;
+      transition: color 0.2s;
+      font-size: 1.1rem;
+    }
+    nav a:hover { color: #00f2fe; }
+    .hero {
+      background: linear-gradient(120deg, #fa709a 0%, #fee140 100%);
+      border-radius: 0 0 25px 25px;
+      margin: 0 auto 30px auto;
+      max-width: 1100px;
+      padding: 50px 30px 40px 30px;
+      color: #fff;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.08);
+    }
+    .hero-text {
+      flex: 1 1 350px;
+      min-width: 300px;
+    }
+    .hero-text h2 {
+      font-size: 2.6rem;
+      margin: 0 0 18px 0;
+    }
+    .hero-text p {
+      font-size: 1.25rem;
+      margin: 0 0 10px 0;
+    }
+    .profile-img {
+      width: 170px;
+      height: 170px;
+      border-radius: 18px;
+      object-fit: cover;
+      margin-left: 40px;
+      box-shadow: 0 6px 24px rgba(0,0,0,0.08);
+    }
+    section {
+      max-width: 1100px;
+      margin: 35px auto;
+      background: #fff;
+      border-radius: 18px;
+      box-shadow: 0 6px 24px rgba(0,0,0,0.08);
+      padding: 40px 30px;
+    }
+    h2 {
+      color: #444;
+      margin-bottom: 20px;
+      font-size: 2rem;
+      font-weight: 700;
+    }
+    .about p {
+      line-height: 1.7;
+      font-size: 1.12rem;
+      margin-bottom: 0;
+    }
+    .services ul {
+      list-style: none;
+      padding: 0;
+      columns: 2;
+      gap: 18px;
+    }
+    .services li {
+      background: #f1f8ff;
+      margin: 10px 0;
+      padding: 14px 18px;
+      border-radius: 9px;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      font-size: 1.09rem;
+    }
+    .services li span {
+      margin-right: 9px;
+      font-size: 1.2em;
+    }
+    .portfolio-images {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+      justify-content: flex-start;
+      margin-top: 10px;
+    }
+    .portfolio-images img {
+      width: 200px;
+      height: 140px;
+      border-radius: 10px;
+      object-fit: cover;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    }
+    .blog-entries {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+      justify-content: flex-start;
+      margin-top: 10px;
+    }
+    .blog-entries img {
+      width: 200px;
+      height: 120px;
+      border-radius: 10px;
+      object-fit: cover;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    }
+    .contact form {
+      max-width: 420px;
+      margin: 0 auto;
+    }
+    .contact input, .contact textarea {
+      width: 100%;
+      margin-bottom: 15px;
+      padding: 11px 13px;
+      border-radius: 7px;
+      border: 1px solid #d1d5db;
+      font-size: 1rem;
+      font-family: inherit;
+      background: #f7fafc;
+      transition: border 0.2s;
+    }
+    .contact input:focus, .contact textarea:focus {
+      outline: none;
+      border: 1.5px solid #00f2fe;
+    }
+    .contact button {
+      background: linear-gradient(90deg, #00f2fe 0%, #4facfe 100%);
+      color: #fff;
+      border: none;
+      padding: 13px 32px;
+      border-radius: 7px;
+      font-size: 1.08rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s;
+      margin-top: 7px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.07);
+    }
+    .contact button:hover {
+      background: linear-gradient(90deg, #43e97b 0%, #38f9d7 100%);
+    }
+    .social-icons {
+      margin-top: 10px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
+    }
+    .social-icons a {
+      text-decoration: none;
+      color: #fff;
+      font-size: 1.08rem;
+      display: flex;
+      align-items: center;
+      background: linear-gradient(90deg, #00f2fe 0%, #4facfe 100%);
+      padding: 7px 16px;
+      border-radius: 7px;
+      transition: background 0.2s, color 0.2s;
+      font-weight: 500;
+      box-shadow: 0 1px 7px rgba(0,0,0,0.06);
+    }
+    .social-icons a:hover {
+      background: linear-gradient(90deg, #fa709a 0%, #fee140 100%);
+      color: #222;
+    }
+    .social-icons i {
+      margin-right: 7px;
+      font-size: 1.2em;
+    }
+    @media (max-width: 900px) {
+      .hero { flex-direction: column; align-items: flex-start; }
+      .profile-img { margin-left: 0; margin-top: 25px; }
+      section { padding: 28px 6vw; }
+    }
+    @media (max-width: 600px) {
+      .nav-container, section, .hero { padding: 0 10px; }
+      .hero { padding: 30px 10px 20px 10px; }
+      .hero-text h2 { font-size: 2rem;}
+      .portfolio-images img, .blog-entries img { width: 100px; height: 72px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <h1>Faysal Ahmed Emon</h1>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#blog">Blog</a>
+        <a href="#contact">Contact</a>
+        <a href="#">Login</a>
+        <a href="#">Signup</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <h2>Hello, I'm Faysal Ahmed Emon</h2>
+        <p>Content Creator | Professional Photographer<br>
+          Facebook Page Monetization Expert</p>
+      </div>
+      <img src="profile.jpg" alt="Faysal Ahmed Emon" class="profile-img">
+    </section>
+    <section class="about" id="about">
+      <h2>About Me</h2>
+      <p>
+        আমি একজন Content Creator এবং Professional Photographer।  
+        Facebook Page Monetization, Meta Subscription, Buy & Sale Services, এবং  
+        Facebook/Instagram Account Problem Solving এ আমি কাজ করি।
+      </p>
+    </section>
+    <section class="services" id="services">
+      <h2>My Services</h2>
+      <ul>
+        <li><span>📸</span>Professional Photography</li>
+        <li><span>🎥</span>Content Creation (Facebook, YouTube)</li>
+        <li><span>💰</span>Facebook Page Monetization Setup</li>
+        <li><span>🔑</span>Meta Subscription Services</li>
+        <li><span>🛠️</span>Buy & Sale Page/Account Setup</li>
+        <li><span>⚡</span>Facebook & Instagram Problem Solving</li>
+      </ul>
+    </section>
+    <section class="portfolio" id="portfolio">
+      <h2>Portfolio / Album</h2>
+      <p>এখানে আমি প্রতিদিন নতুন ছবি/ভিডিও আপলোড করব এবং Facebook/YouTube লিংক শেয়ার করব।</p>
+      <div class="portfolio-images">
+        <img src="https://images.unsplash.com/photo-1519125323398-675f0ddb6308?auto=format&fit=crop&w=400&q=80" alt="Portfolio 1">
+        <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=400&q=80" alt="Portfolio 2">
+        <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=400&q=80" alt="Portfolio 3">
+      </div>
+    </section>
+    <section class="blog" id="blog">
+      <h2>My Blog</h2>
+      <p>এখানে আমি আমার কনটেন্ট, ফটোগ্রাফি এবং নতুন আইডিয়া লিখে শেয়ার করব।</p>
+      <div class="blog-entries">
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=400&q=80" alt="Blog 1">
+        <img src="https://images.unsplash.com/photo-1465101178521-c1a9136a3b99?auto=format&fit=crop&w=400&q=80" alt="Blog 2">
+      </div>
+    </section>
+    <section class="contact" id="contact">
+      <h2>Contact Me</h2>
+      <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <div class="social-icons">
+      <a href="https://facebook.com/yourprofile" target="_blank"><i>📘</i>Facebook</a>
+      <a href="https://youtube.com/yourchannel" target="_blank"><i>▶️</i>YouTube</a>
+      <a href="https://instagram.com/yourprofile" target="_blank"><i>📸</i>Instagram</a>
+      <a href="https://twitter.com/yourprofile" target="_blank"><i>🐦</i>Twitter/X</a>
+    </div>
+    <p style="margin-top:16px;">Email: support@faysalahmedemon.com</p>
+    <p style="margin-top:8px; font-size:0.95em;">&copy; 2025 Faysal Ahmed Emon. All rights reserved.</p>
+  </footer>
+</body>
+</html>
